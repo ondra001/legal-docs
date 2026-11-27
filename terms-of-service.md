@@ -20,7 +20,7 @@ We reserve the right to modify these Terms at any time. Updated Terms will be in
 
 ## 2. Description of Service
 
-FlexLex is a vocabulary learning application that allows users to create, manage, and study flashcard sets. The App operates primarily offline on your device. A limited server-side component is used solely for verifying Pro purchases and entitlements; no personal data is stored on our servers beyond what is described in our Privacy Policy.
+FlexLex is a vocabulary learning application that allows users to create, manage, and study flashcard sets. The App operates primarily offline on your device. A limited server-side component is used solely for verifying Pro purchases and entitlements; no personal data is stored on our servers beyond what is described in our Privacy Policy. If you choose to turn on the optional Device Sync feature (Section 12.5), an end-to-end encrypted copy of your learning data is relayed through and stored on our sync service so that your other linked devices can download it.
 
 ### 2.1 No Professional or Educational Guarantee
 
@@ -260,7 +260,7 @@ This indemnification obligation survives the termination of these Terms and your
 
 ### 12.1 No Guarantee Against Data Loss
 
-All of your learning content is stored exclusively on your device. We do not maintain copies, backups, or replicas of your learning content on any server or cloud service. We do not guarantee the preservation or integrity of any data stored within the App. Data may be lost due to, including but not limited to:
+All of your learning content is stored on your device. We do not maintain readable copies, backups, or replicas of your learning content on any server or cloud service. If you use Device Sync (Section 12.5), only an end-to-end encrypted copy that we cannot read is stored on our sync service, and it is not a backup we can restore for you. We do not guarantee the preservation or integrity of any data stored within the App. Data may be lost due to, including but not limited to:
 
 - App updates or reinstallation
 - Device failure, theft, loss, or damage
@@ -281,6 +281,16 @@ As an additional safeguard, the App may automatically write a single backup file
 
 Backup files created by the App (whether exported manually or written automatically) are not encrypted. You are responsible for storing backups securely and for any consequences of backup files being accessed by unauthorized parties.
 
+### 12.5 Device Sync (Optional)
+
+The App offers an optional Device Sync feature that keeps your learning data the same on devices you link together. It is off by default. How it works and what data it involves are described in Section 5.7 of our Privacy Policy. By turning it on, you agree that:
+
+- **Best effort, no guarantee.** Device Sync is provided free of charge, "as is" and on a best-effort basis. We do not guarantee that it will be available at any particular time, that changes will reach your other devices within any particular time, or that conflicting edits made on different devices will be merged in the way you expect. Device Sync is not a backup service; Sections 12.1 and 12.2 continue to apply, and you should keep your own backups.
+- **Your recovery key.** Your data is encrypted on your devices with a key we never receive. You are solely responsible for keeping your linked devices and your 12-word recovery key safe and private. Anyone who obtains your recovery key, or a valid 6-digit linking code while it is active, may be able to link a device and read your synced data. If you lose all of your linked devices and your recovery key, your synced data cannot be recovered by us or anyone else.
+- **Acceptable use.** You may use Device Sync only to sync your own FlexLex data between your own devices. You must not use it to store or distribute anything other than FlexLex data, attempt to guess linking codes or access other users' sync data, overload or interfere with the service, or circumvent its limits. We may apply reasonable limits (for example on the number of linked devices, storage size or request rate) and may suspend or delete sync groups that breach these Terms.
+- **Deletion and inactivity.** You can remove devices or delete your sync data from the Sync screen at any time. If none of a sync group's devices connects for 12 months, we may delete that group and its encrypted data. Deleting sync data from our server does not delete the copies on your devices.
+- **Changes and discontinuation.** We may change, suspend or discontinue Device Sync. Where reasonably possible we will give at least 30 days' notice through the App before discontinuing it, so that your devices keep their local copies and you can export your data. Discontinuing Device Sync does not affect the data stored on your devices.
+
 ## 13. Modifications to the App
 
 We reserve the right to modify, update, suspend, or discontinue the App (or any part thereof) at any time, with or without notice, and without liability to you. This includes but is not limited to:
@@ -297,7 +307,7 @@ We are not obligated to provide updates, maintenance, support, or bug fixes.
 
 ### 14.1 By You
 
-You may terminate this Agreement at any time by uninstalling the App and deleting all copies from your devices. Upon uninstallation, all data stored by the App on your device will be permanently deleted.
+You may terminate this Agreement at any time by uninstalling the App and deleting all copies from your devices. Upon uninstallation, all data stored by the App on your device will be permanently deleted. If you used Device Sync, uninstalling does not delete your encrypted sync data from our server; delete it from the Sync screen on any linked device before uninstalling, or see Section 12.5 and our Privacy Policy.
 
 ### 14.2 By Us
 
