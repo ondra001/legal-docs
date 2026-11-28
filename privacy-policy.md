@@ -62,6 +62,10 @@ When you purchase, restore or activate FlexLex Pro, the App communicates with ou
 
 So that a Pro entitlement can be restored after a reinstall, this device identifier and the associated entitlement status are **stored** on the verification service. This is the only user-related data we retain on a server. The identifier is a pseudonymous value; it is not linked to your name, email address, or any of your learning content, and it is never shared with or sold to any third party. It is not used for advertising and is not shared with our advertising partner. The communication is encrypted in transit using TLS. See Section 9 for how to request deletion of this record.
 
+### 5.1a Daily Chest (User-Initiated)
+
+When you open the daily chest on the Home screen, the App sends the same pseudonymous device identifier described in Section 5.1 and today's date (as set on your device) to our verification service, which decides the reward and makes sure only one chest is opened per day. The service stores, for that identifier, only the day the last chest was opened and how many days in a row a chest was opened. It contains no personal information and none of your learning content, and it is deleted automatically if no chest is opened for 60 days.
+
 ### 5.2 Spell-Check Dictionaries (User-Initiated)
 
 When you first use spell-check for a given language, the App downloads open-source Hunspell dictionary files from GitHub (`raw.githubusercontent.com`). These files are cached locally for offline use. No personal data is sent during this download.
