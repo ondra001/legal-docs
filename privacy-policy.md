@@ -96,10 +96,11 @@ If you never enter an API key, this feature makes no network requests and none o
 
 ### 5.6 Advertising (Free Version Only)
 
-The free version of the App is supported by advertising supplied by **Google AdMob**, a Google service. Ads appear in two places:
+The free version of the App is supported by advertising supplied by **Google AdMob**, a Google service. Ads appear in three ways:
 
 - A **banner** on browsing screens (such as your library and set details). Banners never appear during a study session.
 - **Rewarded video ads** that you choose to watch in exchange for an in-app benefit, such as an extra heart, gems, or a spin of the Lucky Wheel. These only ever play when you tap to start them.
+- Occasionally, **one full-screen ad** when you leave a study results screen, if you recently spent several minutes on browsing screens while banners couldn't load because your device was offline. To decide this, the App keeps a simple count of that time **on your device only**; it is never sent to us or to Google, and FlexLex Pro turns it off with all other ads.
 
 **FlexLex Pro removes all advertising**, and with it the AdMob data collection described below.
 
