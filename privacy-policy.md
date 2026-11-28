@@ -100,7 +100,7 @@ The free version of the App is supported by advertising supplied by **Google AdM
 
 - A **banner** on browsing screens (such as your library and set details). Banners never appear during a study session.
 - **Rewarded video ads** that you choose to watch in exchange for an in-app benefit, such as an extra heart, gems, or a spin of the Lucky Wheel. These only ever play when you tap to start them.
-- Occasionally, **one full-screen ad** when you leave a study results screen, if you have repeatedly used the App offline, so that banners couldn't load on several occasions in the past week. An occasional offline spell never leads to this ad. To decide this, the App keeps a simple count of those offline uses **on your device only**; it is never sent to us or to Google, and FlexLex Pro turns it off with all other ads.
+- Occasionally, **one full-screen ad** when you leave a study results screen, if you used the App with Wi-Fi switched off or airplane mode on, so that banners couldn't load. Simply being out of range (Wi-Fi left on, no network) never leads to this ad. To decide this, the App checks on your device whether Wi-Fi is switched on and whether airplane mode is on, and keeps a simple count **on your device only**; it is never sent to us or to Google, and FlexLex Pro turns it off with all other ads.
 
 **FlexLex Pro removes all advertising**, and with it the AdMob data collection described below.
 
