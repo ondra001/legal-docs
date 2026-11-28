@@ -1,7 +1,7 @@
 # Terms of Service
 
 **FlexLex**
-**Last Updated: July 2, 2026**
+**Last Updated: November 28, 2026**
 
 Please read these Terms of Service ("Terms", "Agreement") carefully before using the FlexLex mobile application ("the App", "Service") operated by the developer ("we", "us", "our", "the Developer"). By downloading, installing, or using the App, you ("User", "you", "your") agree to be bound by these Terms in their entirety. If you do not agree to these Terms, you must immediately stop using and uninstall the App.
 
@@ -20,7 +20,7 @@ We reserve the right to modify these Terms at any time. Updated Terms will be in
 
 ## 2. Description of Service
 
-FlexLex is a vocabulary learning application that allows users to create, manage, and study flashcard sets. The App operates primarily offline on your device. A limited server-side component is used solely for verifying Pro purchases and processing promotional codes; no personal data is stored on our servers beyond what is described in our Privacy Policy.
+FlexLex is a vocabulary learning application that allows users to create, manage, and study flashcard sets. The App operates primarily offline on your device. A limited server-side component is used solely for verifying Pro purchases and entitlements; no personal data is stored on our servers beyond what is described in our Privacy Policy.
 
 ### 2.1 No Professional or Educational Guarantee
 

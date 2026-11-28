@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **FlexLex**
-**Last Updated: August 2, 2026**
+**Last Updated: November 28, 2026**
 
 This Privacy Policy describes how FlexLex ("the App", "we", "us", or "our") handles information when you use our mobile application. By using the App, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.
 
@@ -57,7 +57,7 @@ The App is designed to work offline. Most features that require an internet conn
 
 ### 5.1 Pro Purchase Verification (User-Initiated)
 
-When you purchase or restore FlexLex Pro or redeem a promotional or gift code, the App communicates with our verification service hosted on Cloudflare Workers (`flexlex-pro.flexlexapp.workers.dev`). During this process, a device identifier (derived from your device hardware information) is sent to verify and bind your Pro entitlement to your device.
+When you purchase, restore or activate FlexLex Pro, the App communicates with our verification service hosted on Cloudflare Workers (`flexlex-pro.flexlexapp.workers.dev`). During this process, a device identifier (derived from your device hardware information) is sent to verify and bind your Pro entitlement to your device.
 
 So that a Pro entitlement can be restored after a reinstall, this device identifier and the associated entitlement status are **stored** on the verification service. This is the only user-related data we retain on a server. The identifier is a pseudonymous value; it is not linked to your name, email address, or any of your learning content, and it is never shared with or sold to any third party. It is not used for advertising and is not shared with our advertising partner. The communication is encrypted in transit using TLS. See Section 9 for how to request deletion of this record.
 
