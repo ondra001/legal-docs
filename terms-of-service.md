@@ -1,7 +1,7 @@
 # Terms of Service
 
 **FlexLex**
-**Last Updated: November 28, 2026**
+**Last Updated: November 29, 2026**
 
 Please read these Terms of Service ("Terms", "Agreement") carefully before using the FlexLex mobile application ("the App", "Service") operated by the developer ("we", "us", "our", "the Developer"). By downloading, installing, or using the App, you ("User", "you", "your") agree to be bound by these Terms in their entirety. If you do not agree to these Terms, you must immediately stop using and uninstall the App.
 

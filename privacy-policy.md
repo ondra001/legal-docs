@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **FlexLex**
-**Last Updated: November 28, 2026**
+**Last Updated: November 29, 2026**
 
 This Privacy Policy describes how FlexLex ("the App", "we", "us", or "our") handles information when you use our mobile application. By using the App, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.
 
