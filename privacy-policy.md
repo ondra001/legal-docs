@@ -7,7 +7,7 @@ This Privacy Policy describes how FlexLex ("the App", "we", "us", or "our") hand
 
 ## 1. Overview
 
-FlexLex is a vocabulary learning application designed with a privacy-first approach. The App operates primarily offline. All learning data you create — your sets, cards, images, progress and statistics — stays on your device unless you choose to export or share it, or turn on Device Sync (in which case it leaves your device only end-to-end encrypted — see Section 5.7). We do not sell your personal data, and we do not use analytics or tracking of any kind for our own purposes.
+FlexLex is a vocabulary learning application designed with a privacy-first approach. The App operates primarily offline. All learning data you create — your sets, cards, images, progress and statistics — stays on your device unless you choose to export or share it, or turn on Device Sync or share a set with a short link (in which cases it leaves your device only end-to-end encrypted — see Sections 5.7 and 5.8). We do not sell your personal data, and we do not use analytics or tracking of any kind for our own purposes.
 
 There are four exceptions to the offline-by-default rule, each described in detail in Section 5:
 
@@ -141,6 +141,15 @@ In addition, your IP address is necessarily processed when your device connects.
 
 **Your recovery key.** If you lose all of your linked devices, the recovery key is the only way to link a new device and get your data back. Keep it safe and private. Because we cannot read your data, **if you lose all of your devices and your recovery key, we cannot recover your synced data for you.**
 
+### 5.8 Share Links (End-to-End Encrypted)
+
+When you share a set with **Share link**, **Copy** or the **QR code** while your device is online, the App creates a short link (for example `flexlex.app/s/?Ab3dE5fG#3.…`). To keep the link short, the set is stored on our server instead of inside the link:
+
+- **Encrypted on your device first.** The App encrypts the set — its name, languages, words, translations and the optional "Shared by" name you typed — on your device with a new random key (AES-GCM) before uploading it. The key is placed only in the part of the link after the `#`, which browsers and apps do not send to any server. Our server therefore stores the set **only as unreadable ciphertext**; we cannot read it, and neither can Cloudflare. Anyone you give the full link to can open the set.
+- **What the server stores.** The ciphertext, a random link identifier, a hash of a random deletion token held by your App, a one-way hash of your IP address (used only to limit how many links one address can create per day), whether the link is a Pro link, and when the link was created and last opened. It runs on Cloudflare Workers and D1, as in Section 5.7. Your IP address is otherwise processed only for short-lived rate limiting.
+- **How long it is kept.** A link is deleted automatically **12 months after it was last opened**; every opening restarts that period. Links created with FlexLex Pro do not expire. You can ask us to delete a link at the address in Section 16.
+- **Without the server.** When your device is offline, and always for **NFC tap-to-share**, the App puts the whole set inside the link, the QR code or the NFC transfer itself, and nothing is uploaded.
+
 ## 6. Backup and Export
 
 The App allows you to export your study sets and create full backups of your data. Exported files are saved in standard formats (.json, .zip) and shared via your device's native share sheet. Once you share or save a backup file, the security of that file is your responsibility. Backup files are not encrypted by the App.
@@ -151,7 +160,7 @@ We strongly recommend storing backups in a secure location and not sharing them 
 
 ## 7. Data Sharing
 
-We do not sell, rent, or trade your data. We do not disclose your learning content to any third party, with one exception you control: if you enable AI Story generation with your own Gemini API key, the study content you generate from is sent to Google (Section 5.5). If you turn on Device Sync (Section 5.7), your learning content is stored on our sync service only in end-to-end encrypted form that neither we nor Cloudflare can read.
+We do not sell, rent, or trade your data. We do not disclose your learning content to any third party, with one exception you control: if you enable AI Story generation with your own Gemini API key, the study content you generate from is sent to Google (Section 5.5). If you turn on Device Sync (Section 5.7), or share a set with a short link (Section 5.8), that content is stored on our service only in end-to-end encrypted form that neither we nor Cloudflare can read.
 
 Your study content is **never** shared with our advertising partner and is never used to target ads.
 
@@ -163,6 +172,7 @@ Outbound connections the App makes, and what each carries:
 | AI Story generation, if enabled (Section 5.5) | Google Gemini API | **Yes** — the words in the selected set and your prompt |
 | Pro purchase verification (Section 5.1) | Our Cloudflare Worker | No — only a pseudonymous device identifier |
 | Device Sync, if turned on (Section 5.7) | Our Cloudflare Worker / D1 | **Only end-to-end encrypted** — we cannot read it |
+| Short share links, when you share a set online (Section 5.8) | Our Cloudflare Worker / D1 | **Only end-to-end encrypted** — we cannot read it |
 | Spell-check dictionaries (Section 5.2) | GitHub | No |
 | Translation models, Android (Section 5.3) | Google | No |
 | Manual export or share | Wherever you send it | Yes — you choose the destination |
@@ -189,6 +199,7 @@ The only data **we** retain off your device is:
 
 - the pseudonymous device identifier and associated Pro entitlement status described in Section 5.1. This record contains no personal information and none of your learning content. If you would like this record deleted, contact us at the address in Section 16 and we will remove it; deleting it does not affect any data stored on your device;
 - if you use Device Sync, the encrypted sync data and the operational data listed in Section 5.7. You control it from the App: **turning Sync off** on a device stops that device syncing and keeps its local data; **removing a device** in the Sync screen revokes its access; **deleting your sync data** (also in the Sync screen) permanently erases the whole sync group — all encrypted data and device records — from our server. You can also ask us at the address in Section 16 to delete a sync group; because the data does not identify you, we may ask for details only you would know (such as a device name and the approximate date you set up Sync). If none of a sync group's devices has connected for **12 months**, we may delete that group and its encrypted data. Deleting sync data from our server does not delete the copies already on your devices.
+- the encrypted short share links described in Section 5.8, deleted automatically 12 months after they were last opened (Pro links do not expire), or earlier on request.
 
 Data collected by **Google** — through AdMob (Section 5.6) or, if you enabled it, the Gemini API (Section 5.5) — is held by Google under its own retention policies and is not ours to delete. To exercise rights over that data, use Google's own controls (for advertising, reset or delete your advertising ID as described in Section 5.6; for the Gemini API, use the Google account that owns the API key).
 
