@@ -1,7 +1,7 @@
 # Terms of Service
 
 **FlexLex**
-**Last Updated: November 29, 2026**
+**Last Updated: [release date of 1.3.0]**
 
 Please read these Terms of Service ("Terms", "Agreement") carefully before using the FlexLex mobile application ("the App", "Service") operated by the developer ("we", "us", "our", "the Developer"). By downloading, installing, or using the App, you ("User", "you", "your") agree to be bound by these Terms in their entirety. If you do not agree to these Terms, you must immediately stop using and uninstall the App.
 
@@ -20,7 +20,7 @@ We reserve the right to modify these Terms at any time. Updated Terms will be in
 
 ## 2. Description of Service
 
-FlexLex is a vocabulary learning application that allows users to create, manage, and study flashcard sets. The App operates primarily offline on your device. A limited server-side component is used solely for verifying Pro purchases and entitlements; no personal data is stored on our servers beyond what is described in our Privacy Policy. If you choose to turn on the optional Device Sync feature (Section 12.5), an end-to-end encrypted copy of your learning data is relayed through and stored on our sync service so that your other linked devices can download it.
+FlexLex is a vocabulary learning application that allows users to create, manage, and study flashcard sets. The App operates primarily offline on your device. A limited server-side component is used for a few optional functions, such as Device Sync; no personal data is stored on our servers beyond what is described in our Privacy Policy. If you choose to turn on the optional Device Sync feature (Section 12.5), an end-to-end encrypted copy of your learning data is relayed through and stored on our sync service so that your other linked devices can download it.
 
 ### 2.1 No Professional or Educational Guarantee
 
@@ -35,15 +35,17 @@ The App is a personal self-study tool and does not provide professional language
 
 ### 3.1 FlexLex Pro
 
-Certain features of the App ("Pro features") require a paid subscription ("FlexLex Pro"). Pro features are clearly indicated within the App. The free version of the App remains fully functional without a Pro subscription, subject to the limitations described in the App.
+Version 1.3.0 and later of the App do not offer FlexLex Pro ("Pro") to new buyers. These versions contain no ads, and the features that Pro unlocked in earlier versions are available to everyone who uses them. We may offer a paid version with other features in the future; its price and contents will be shown before you buy.
+
+In versions 1.2.x and earlier, Pro is a paid subscription that removes ads and unlocks the features shown in the App at the time of purchase ("Pro features"). Sections 3.2 to 3.10 apply to everyone who bought Pro, whichever version they use now.
 
 ### 3.2 Billing
 
-FlexLex Pro is available as an auto-renewing annual subscription billed at $15.00 USD per year (or the equivalent price in your local currency as displayed at the time of purchase). Billing is handled exclusively by Google Play (Android) or Apple App Store (iOS). By subscribing, you agree to the billing terms of the applicable platform. We do not process payments directly and do not have access to your payment information.
+In versions that offer it, FlexLex Pro is an auto-renewing annual subscription billed at $15.00 USD per year (or the equivalent price in your local currency as displayed at the time of purchase). An existing subscription keeps renewing until you cancel it (Section 3.4); updating the App does not cancel it. Billing is handled exclusively by Google Play (Android) or Apple App Store (iOS). By subscribing, you agree to the billing terms of the applicable platform. We do not process payments directly and do not have access to your payment information.
 
 ### 3.3 Free Trial
 
-A 30-day free trial of Pro features may be offered to new users. The trial is non-transferable, limited to one per device, and may not be available if you have previously used a trial on the same device. After the trial period, your subscription will automatically renew at the standard price unless cancelled before the trial ends.
+The 30-day free trial offered in the earliest versions of the App has been retired and is no longer available.
 
 ### 3.4 Cancellation and Refunds
 
@@ -67,7 +69,7 @@ Purchase processing, subscription management, and billing are handled exclusivel
 
 ### 3.9 Purchase Verification Availability
 
-Pro access is verified through our purchase verification service. While we make reasonable efforts to keep this service available, we do not guarantee uninterrupted availability. Temporary unavailability of the verification service does not entitle you to a refund or any compensation. Your Pro entitlement remains valid and will be restored once the service is available again.
+Purchases are confirmed by Google Play or Apple App Store. In rare cases Pro is activated through our own verification service instead. While we make reasonable efforts to keep that service available, we do not guarantee uninterrupted availability. Temporary unavailability of a store or of our service does not end your Pro entitlement, which will be restored once the service is available again.
 
 ### 3.10 Termination of Pro Access
 
@@ -75,14 +77,14 @@ We reserve the right to terminate or suspend your Pro subscription without refun
 
 ### 3.11 Virtual Currency (Gems)
 
-The App may include a virtual currency ("Gems") that can be earned through use of the App and, where offered, purchased through Google Play as a consumable in-app product. Gems and any other virtual items:
+The App may include a virtual currency ("Gems") that can be earned through use of the App and spent on items within it. Version 1.3.0 and later do not sell Gems. Earlier versions offered them through Google Play as a consumable in-app product; a pack you already paid for is still delivered. Gems and any other virtual items:
 
 - Have no monetary value, are not redeemable for cash, and cannot be exchanged, transferred, sold, or traded outside the App;
 - Are licensed to you for personal, non-commercial use within the App only; you acquire no ownership or property interest in them;
 - Are consumed when used within the App. Purchases of consumable virtual currency are final and non-refundable once the Gems have been delivered to your account, except where a refund is required by the applicable platform's policy or by mandatory law;
 - May be modified, revalued, expired, or discontinued by us at any time, with or without notice, and without liability to you.
 
-We do not process Gem purchases directly; all purchases are handled by Google Play, subject to its terms, and we do not have access to your payment information. Any Gems you have earned or purchased are forfeited if your access to the App is terminated under these Terms or if you uninstall the App.
+We do not process Gem purchases directly; all such purchases are or were handled by Google Play, subject to its terms, and we do not have access to your payment information. Any Gems you have earned or purchased are forfeited if your access to the App is terminated under these Terms or if you uninstall the App.
 
 ## 4. License
 
@@ -132,12 +134,14 @@ You are solely responsible for ensuring that any images you add to the App (whet
 
 The App may interact with or enable access to third-party services, websites, and content. These include but are not limited to:
 
-- **Google ML Kit** — for on-device OCR and translation
+- **Google ML Kit** — for on-device OCR, language detection and translation
+- **Google Play Billing** — for purchases
 - **GitHub** (raw.githubusercontent.com) — for downloading spell-check dictionaries
-- **Hugging Face** (huggingface.co) and/or **Google AI Core (Gemini Nano)** — for the optional, on-device AI story generation feature (see the Privacy Policy for details)
+- **Ente** (models.ente.io) — for downloading the handwriting recognition model on Android
 - **Your device's text-to-speech service** — for word pronunciation
 - **Your device's native share functionality** — for importing and exporting files
-- **Our purchase verification service** (Cloudflare Workers) — for verifying Pro purchases and administering the free trial
+- **Cloudflare** (Workers and D1) — which hosts Device Sync and our verification service
+- **In versions 1.2.x and earlier only: Google AdMob** — for advertising, and the **Google Gemini API** — for the optional AI story feature, used with your own API key (see the Privacy Policy for details)
 
 ### 6.1 Third-Party Terms
 
@@ -196,7 +200,7 @@ YOU EXPRESSLY ACKNOWLEDGE AND AGREE THAT YOUR USE OF THE APP IS AT YOUR SOLE RIS
 - Creating and maintaining backups of your data
 - Compliance with applicable laws when using the App
 - Any interactions with third-party services accessed through the App
-- Any inability to access Pro features due to purchase verification service unavailability
+- Any inability to access Pro features, if you bought them, due to a store or verification service being unavailable
 - Any changes to, removal of, or interruption of Pro features
 - Any failure of a third-party billing platform to process or renew your subscription
 - Any bugs, errors, crashes, or unexpected behaviour in the App
@@ -204,7 +208,7 @@ YOU EXPRESSLY ACKNOWLEDGE AND AGREE THAT YOUR USE OF THE APP IS AT YOUR SOLE RIS
 
 YOU VOLUNTARILY ASSUME ALL SUCH RISKS, KNOWN AND UNKNOWN, EVEN IF ARISING FROM THE NEGLIGENCE OR FAULT OF THE DEVELOPER.
 
-YOUR SOLE AND EXCLUSIVE REMEDY FOR DISSATISFACTION WITH THE APP OR ANY OF ITS FEATURES IS TO CANCEL YOUR SUBSCRIPTION AND STOP USING AND UNINSTALL THE APP. NO OTHER REMEDY, INCLUDING ANY CLAIM FOR DAMAGES, SHALL BE AVAILABLE TO YOU.
+YOUR SOLE AND EXCLUSIVE REMEDY FOR DISSATISFACTION WITH THE APP OR ANY OF ITS FEATURES IS TO CANCEL YOUR SUBSCRIPTION (IF YOU HAVE ONE) AND STOP USING AND UNINSTALL THE APP. NO OTHER REMEDY, INCLUDING ANY CLAIM FOR DAMAGES, SHALL BE AVAILABLE TO YOU.
 
 ## 10. Limitation of Liability
 
