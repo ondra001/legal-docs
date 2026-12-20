@@ -5,17 +5,19 @@
 
 This Privacy Policy describes how FlexLex ("the App", "we", "us", or "our") handles information when you use our mobile application. By using the App, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.
 
+**Who is responsible for your data.** The controller is **[full legal name]**, trading as **Wamaly**, [registered business address], Czech Republic, company ID (IČO) [number]. You can reach us at privacy@flexlex.app.
+
 ## 1. Overview
 
 FlexLex is a vocabulary learning application designed with a privacy-first approach. The App operates primarily offline. All learning data you create — your sets, cards, images, progress and statistics — stays on your device unless you choose to export or share it, or turn on Device Sync (in which case it leaves your device only end-to-end encrypted — see Section 5.7). We do not sell your personal data, and we do not use analytics or tracking of any kind for our own purposes.
 
-The current version of the App contains no advertising. Earlier versions did: if you use version 1.2.x or earlier, please also read Section 1.1.
+The current version of the App contains no advertising and no purchases. If you use version 1.2.x or earlier, please also read Section 1.1.
 
 The exceptions to the offline-by-default rule are described in detail in Section 5. The main ones are:
 
 - **Device Sync (optional, off by default).** If you turn it on, your learning data is encrypted on your device with a key only your devices hold, and the encrypted copy is relayed through and stored on a server we operate so your other linked devices can download it. We cannot read it. See Section 5.7.
 - **Downloads you start.** Spell-check dictionaries, translation models and the handwriting recognition model are downloaded the first time you use them. These downloads carry none of your learning content. See Sections 5.2, 5.3 and 5.3a.
-- **Google services inside the App.** Google ML Kit, which reads text from pictures, recognises languages and translates on your device, may send Google technical and diagnostic data. Google Play handles purchases. See Sections 5.1 and 5.3.
+- **Google services inside the App.** Google ML Kit, which reads text from pictures, recognises languages and translates on your device, may send Google technical and diagnostic data. Google Play is contacted when the App starts. See Sections 5.1 and 5.3.
 
 Apart from these, we do not transmit your learning content anywhere unless you share or export it yourself, and we never receive it in readable form.
 
@@ -23,7 +25,7 @@ Apart from these, we do not transmit your learning content anywhere unless you s
 
 Some features were removed or switched off in version 1.3.0. They still work in older versions, so this policy still describes them. If you have not updated yet, these sections also apply to you:
 
-- **Advertising** by Google AdMob, which collects your device's advertising identifier (Section 5.6)
+- **The Google AdMob advertising kit.** We have switched off advertising, but the kit is still inside those versions and may contact Google (Section 5.6)
 - **The daily chest**, which sends a pseudonymous identifier to our server (Section 5.1a)
 - **AI Story generation** with your own Google Gemini API key (Section 5.5)
 - **The free trial of FlexLex Pro** in the earliest versions, which left a pseudonymous record on our server (Section 5.1)
@@ -40,7 +42,7 @@ Updating the App to version 1.3.0 or later ends the data collection described in
 - We do **not** show ads or collect your advertising identifier in version 1.3.0 and later. In older versions, your study sets, cards, images and learning progress were never sent to our advertising partner or used to target ads
 - We do **not** sell or rent your data to data brokers
 
-**Important:** versions 1.2.x and earlier display third-party ads unless you own FlexLex Pro, and the Google AdMob SDK in those versions collects your advertising identifier and certain device and usage data for its own purposes. That collection is described in Section 5.6 and is governed by Google's privacy policy, not ours. If you do not want it, update the App to version 1.3.0 or later.
+**Important:** versions 1.2.x and earlier still contain the Google AdMob kit, which may collect your advertising identifier and certain device data for Google's own purposes. See Section 5.6. If you do not want this, update the App to version 1.3.0 or later.
 
 ## 3. Data Stored on Your Device
 
@@ -74,16 +76,16 @@ The App also uses these device features. None of them sends data to us:
 
 The App is designed to work offline. Most features that require an internet connection are optional and user-initiated. The following can happen on their own:
 
-- Google Play Billing, part of Google Play on your device, is contacted when the App starts, so that a purchase you already paid for is delivered (Section 5.1).
+- Google Play Billing, part of Google Play on your device, is contacted when the App starts (Section 5.1).
 - Google ML Kit may send Google technical and diagnostic data (Section 5.3).
 - If you have turned Device Sync on, your devices sync in the background while you use the App (Section 5.7).
-- In versions 1.2.x and earlier, ads load automatically as you use the App (Section 5.6).
+- In versions 1.2.x and earlier, the Google AdMob kit may contact Google (Section 5.6).
 
-### 5.1 Purchases and FlexLex Pro
+### 5.1 Google Play and Our Verification Service
 
-**Version 1.3.0 and later.** The App does not currently offer FlexLex Pro or gem packs to new buyers. If you bought something in an earlier version, your purchase stays valid. Purchases, renewals and restores are handled by Google Play (or the Apple App Store). When the App starts, it asks Google Play on your device about its products and about purchases that have not been delivered yet. We do not receive your payment details, and your purchases are not stored on our server. Google's handling of this data is governed by [Google's Privacy Policy](https://policies.google.com/privacy).
+**Google Play.** The App is free and sells nothing. When it starts, it still asks Google Play on your device whether there is a purchase from an earlier version that has not been delivered yet. We receive no payment details, and nothing about purchases is stored on our server. Google's handling of this data is governed by [Google's Privacy Policy](https://policies.google.com/privacy).
 
-In rare cases Pro is activated through our own verification service instead of the app store. The service is hosted on Cloudflare Workers (`flexlex-pro.flexlexapp.workers.dev`). The App then sends only the activation details you type in. No device identifier is sent, and the details you type are not stored.
+**Our verification service.** In rare cases features are activated through a service of our own. It is hosted on Cloudflare Workers (`flexlex-pro.flexlexapp.workers.dev`). The App then sends only the activation details you type in. No device identifier is sent, and the details you type are not stored.
 
 **The free trial in the earliest versions.** Early releases of the App included a 30-day trial of FlexLex Pro, which has since been retired. So that the trial could be used only once per device, the App sent our verification service a one-way hash of a device identifier and a random installation identifier. The service **stored** these together with the start and end date of the trial. Such a record may still exist if you used one of those versions. It is pseudonymous: it is not linked to your name, email address, or any of your learning content, it is not used for advertising, and it is never shared with or sold to any third party. See Section 9 for how to request its deletion.
 
@@ -137,27 +139,21 @@ If you never enter an API key, this feature makes no network requests and none o
 
 **Version 1.3.0 and later contain no ads and no advertising SDK.** They do not collect your advertising identifier. The rest of this section applies only if you use an older version.
 
-In those versions, the App is supported by advertising supplied by **Google AdMob**, a Google service, unless you own FlexLex Pro. Ads appear in three ways:
+We have switched off advertising for older versions as well, so they should no longer show ads. The Google AdMob kit is still inside them, though, and may contact Google when the App runs.
 
-- A **banner** on browsing screens (such as your library and set details). Banners never appear during a study session.
-- **Rewarded video ads** that you choose to watch in exchange for an in-app benefit, such as an extra heart, gems, or a spin of the Lucky Wheel. These only ever play when you tap to start them.
-- Occasionally, **one full-screen ad** when you leave a study results screen, if you used the App with Wi-Fi switched off or airplane mode on, so that banners couldn't load. Simply being out of range (Wi-Fi left on, no network) never leads to this ad. To decide this, the App checks on your device whether Wi-Fi is switched on and whether airplane mode is on, and keeps a simple count **on your device only**; it is never sent to us or to Google, and FlexLex Pro turns it off with all other ads.
+**What the kit may collect.** This typically includes:
 
-**Updating to version 1.3.0 or later removes all advertising**, and with it the AdMob data collection described below. In older versions, FlexLex Pro does the same.
-
-**What is collected.** To serve, cap, measure and (where permitted) personalise ads, the Google AdMob SDK collects information from your device. This typically includes:
-
-- Your device's **advertising identifier** (the Android Advertising ID / Apple IDFA) — a resettable, pseudonymous ID used for ad personalisation, frequency capping and fraud prevention
+- Your device's **advertising identifier** (the Android Advertising ID / Apple IDFA) — a resettable, pseudonymous ID used by Google for advertising and fraud prevention
 - **Device and connection information** — device model, operating system version, language, country, screen characteristics, coarse network information and IP address (from which approximate, city-level location may be derived)
-- **Ad interaction data** — which ads were requested, shown, viewed, or clicked, and diagnostic and performance information
+- **Diagnostic information** — such as ad requests and how the kit performs
 
 This collection is performed by Google's SDK for Google's own purposes as an independent controller. **We do not receive this data**, we do not combine it with anything else in the App, and none of your study sets, cards, images, learning progress, or statistics are ever sent to Google for advertising. Google's handling of this data is governed by [Google's Privacy Policy](https://policies.google.com/privacy) and the [Google Advertising Privacy & Terms](https://policies.google.com/technologies/partner-sites). For details on how AdMob uses data, see [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites).
 
 **Your choices.**
 
-- **Consent (EEA, UK, Switzerland).** On first launch in a region where it is required, these versions show a Google-certified consent message (Google's User Messaging Platform) before any ad loads, letting you accept or reject personalised advertising. Declining does not restrict your use of the App — you will simply see non-personalised ads. You can withdraw or change a previously given consent at any time by clearing the App's data (*Settings → Apps → FlexLex → Clear Data* on Android), which causes the consent message to be shown again on the next launch.
+- **Consent (EEA, UK, Switzerland).** Where it is required, these versions show a Google-certified consent message. You can change your choice at any time by clearing the App's data (*Settings → Apps → FlexLex → Clear Data* on Android), which shows the message again. This also deletes your sets, so make a backup first.
 - **Reset or limit your advertising ID.** On Android: *Settings → Privacy → Ads*, where you can reset the ID or delete it entirely. On iOS: *Settings → Privacy & Security → Tracking*.
-- **Remove ads entirely.** Update the App to version 1.3.0 or later.
+- **Remove the advertising kit entirely.** Update the App to version 1.3.0 or later.
 
 ### 5.7 Device Sync (Optional, End-to-End Encrypted)
 
@@ -165,7 +161,7 @@ Device Sync keeps your learning data the same on several devices you own — for
 
 **How it works.** When you turn Sync on, the App creates a random 256-bit sync key on your device and shows you a 12-word **recovery key** once. To link another device, you open Sync on a device that already syncs, which shows a 6-digit code that is valid for 10 minutes and can be used once; you type that code on the new device, and the sync key is passed to it in encrypted form. From then on, each linked device encrypts its changes **on the device** (XChaCha20-Poly1305) before uploading them, and downloads and decrypts the changes made on your other devices.
 
-**What is synced.** Your folders, sets, words and translations, learning and spaced-repetition progress, daily study statistics, upcoming tests, and some settings (such as your daily goal and reminders). Card pictures are not synced yet; they stay on the device where you added them. Gems and purchases (including FlexLex Pro) are **not** synced — Pro remains tied to your app-store account — and device-specific settings such as theme and haptics stay on each device.
+**What is synced.** Your folders, sets, words and translations, learning and spaced-repetition progress, daily study statistics, upcoming tests, and some settings (such as your daily goal and reminders). Card pictures are not synced yet; they stay on the device where you added them. Gems are **not** synced, and device-specific settings such as theme and haptics stay on each device.
 
 **What our server stores and can see.** The encrypted data is relayed through and stored on our sync service, which runs on Cloudflare Workers and Cloudflare D1 (the same provider as Section 5.1). The server stores your learning data **only as unreadable ciphertext**; the key needed to read it never leaves your devices unencrypted, and we have no way to decrypt it. To operate the service, the server does see and store:
 
@@ -201,13 +197,13 @@ Outbound connections the App makes, and what each carries:
 | Feature | Connects to | Carries your learning content? |
 |---|---|---|
 | Device Sync, if turned on (Section 5.7) | Our Cloudflare Worker / D1 | **Only end-to-end encrypted** — we cannot read it |
-| Purchases (Section 5.1) | Google Play | No |
-| Activating Pro through our own service (Section 5.1) | Our Cloudflare Worker | No — only the activation details you type in |
+| Google Play check at start (Section 5.1) | Google Play | No |
+| Activation through our own service (Section 5.1) | Our Cloudflare Worker | No — only the activation details you type in |
 | Spell-check dictionaries (Section 5.2) | GitHub | No |
 | Translation models and ML Kit diagnostics, Android (Section 5.3) | Google | No |
 | Handwriting recognition model, Android (Section 5.3a) | Ente (`models.ente.io`) | No |
 | Manual export or share, *Report a problem* (Section 6) | Wherever you send it | Yes for exports and shared sets — you choose the destination |
-| **Versions before 1.3.0 only:** advertising (Section 5.6) | Google AdMob | No — but collects your advertising ID and device/usage data |
+| **Versions before 1.3.0 only:** advertising kit, switched off (Section 5.6) | Google AdMob | No — but may collect your advertising ID and device data |
 | **Versions before 1.3.0 only:** AI Story generation, if enabled (Section 5.5) | Google Gemini API | **Yes** — the words in the selected set and your prompt |
 | **Versions before 1.3.0 only:** daily chest (Section 5.1a) | Our Cloudflare Worker | No — only a pseudonymous installation identifier and the date |
 
@@ -217,7 +213,7 @@ The automatic post-update backup described in Section 6 is written only to your 
 
 The App is intended for a general audience and is **not directed to children under 13** (or the applicable age of digital consent in your jurisdiction). We do not knowingly collect personal information from children.
 
-Version 1.3.0 and later contain no ads. Parents should be aware that versions 1.2.x and earlier display third-party ads and that the Google AdMob SDK in them collects the advertising identifier and device data described in Section 5.6. Where required, ads are served in non-personalised form for users identified as children or below the age of consent. The AI Story feature of those versions requires an adult to supply a Google API key and, once enabled, sends study content to Google (Section 5.5).
+Version 1.3.0 and later contain no ads and no advertising kit. Versions 1.2.x and earlier still contain the Google AdMob kit described in Section 5.6, so we recommend updating a child's device. The AI Story feature of those versions requires an adult to supply a Google API key and, once enabled, sends study content to Google (Section 5.5).
 
 Children should use the App under parental supervision, particularly for features that require internet access. If you believe a child has provided personal information through the App, contact us at the address in Section 16.
 
@@ -251,13 +247,24 @@ The App processes your learning content locally on your device. Our own services
 
 ## 13. Your Rights
 
-Because your learning content never leaves your device unless you send it somewhere (or, with Device Sync, only in end-to-end encrypted form), traditional data subject rights (access, rectification, erasure, portability) under regulations such as GDPR, CCPA and similar laws are exercised directly on your device through the App's built-in functionality (editing, deleting and exporting your data).
+**Why we may use your data.** Under the EU's General Data Protection Regulation (GDPR) we rely on these reasons:
+
+| What | Reason |
+|---|---|
+| Device Sync data (Section 5.7) | Needed to provide the service you asked for (Article 6(1)(b)) |
+| IP addresses, used to limit requests and prevent abuse (Sections 5.1 and 5.7) | Our legitimate interest in keeping the service safe (Article 6(1)(f)) |
+| Records of the old free trial and daily chest (Sections 5.1 and 5.1a) | Our legitimate interest in preventing repeated claims (Article 6(1)(f)) |
+| Messages you send us | Our legitimate interest in answering you (Article 6(1)(f)) |
+
+**What you can ask for.** You can ask us for access to your data, a copy of it, and its correction or deletion. You can ask us to limit how we use it, and object to uses based on our legitimate interest. You can also complain to the data protection authority where you live. In the Czech Republic that is the Office for Personal Data Protection (Úřad pro ochranu osobních údajů, https://uoou.gov.cz).
+
+Your learning content stays on your device unless you send it somewhere (or, with Device Sync, leaves it only in end-to-end encrypted form), so you can see, change, export and delete it directly in the App.
 
 For the limited data that does leave your device:
 
 - **The free trial record we may hold** (Section 5.1) — request deletion at the address in Section 16.
 - **Device Sync data** (Section 5.7) — remove devices or delete your whole sync group from the Sync screen in the App, or contact us as described in Section 9. Because the content is end-to-end encrypted, we cannot provide a readable copy of it; you can export your data from the App itself at any time.
-- **Advertising data held by Google, versions before 1.3.0** (Section 5.6) — update the App to stop ad serving altogether, withdraw or change consent as described in Section 5.6, or reset or delete your advertising identifier in your device settings. Google is the controller for this data; requests concerning it should be directed to Google.
+- **Advertising data held by Google, versions before 1.3.0** (Section 5.6) — update the App to remove the advertising kit, change consent as described in Section 5.6, or reset or delete your advertising identifier in your device settings. Google is the controller for this data; requests concerning it should be directed to Google.
 - **Gemini API data, versions before 1.3.0** (Section 5.5) — governed by the Google account that owns the API key you supplied. Remove the key in the App's settings, or update the App, to stop any further transmission.
 
 We do not sell personal information, and we do not share it for cross-context behavioural advertising as those terms are defined under the CCPA/CPRA.
@@ -273,6 +280,8 @@ THE APP IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS. WE MAKE NO WARRANTIE
 ## 16. Contact
 
 If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:
+
+**[full legal name]**, trading as **Wamaly**, [registered business address], Czech Republic, company ID (IČO) [number]
 
 **Email:** privacy@flexlex.app
 

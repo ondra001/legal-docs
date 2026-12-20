@@ -3,7 +3,7 @@
 **FlexLex**
 **Last Updated: [release date of 1.3.0]**
 
-Please read these Terms of Service ("Terms", "Agreement") carefully before using the FlexLex mobile application ("the App", "Service") operated by the developer ("we", "us", "our", "the Developer"). By downloading, installing, or using the App, you ("User", "you", "your") agree to be bound by these Terms in their entirety. If you do not agree to these Terms, you must immediately stop using and uninstall the App.
+Please read these Terms of Service ("Terms", "Agreement") carefully before using the FlexLex mobile application ("the App", "Service") operated by **[full legal name]**, trading as **Wamaly**, [registered business address], Czech Republic, company ID (IČO) [number] ("we", "us", "our", "the Developer"). By downloading, installing, or using the App, you ("User", "you", "your") agree to be bound by these Terms in their entirety. If you do not agree to these Terms, you must immediately stop using and uninstall the App.
 
 BY USING THE APP, YOU ACKNOWLEDGE THAT YOU HAVE READ THESE TERMS, UNDERSTAND THEM, AND AGREE TO BE BOUND BY THEM. IF YOU DO NOT AGREE TO THESE TERMS, YOU MUST NOT USE THE APP.
 
@@ -31,60 +31,17 @@ The App is a personal self-study tool and does not provide professional language
 - Any specific learning outcomes, test scores, or academic results
 - The suitability of the App for any particular educational purpose or certification
 
-## 3. Pro Subscription and In-App Purchases
+## 3. Price and Gems
 
-### 3.1 FlexLex Pro
+### 3.1 The App Is Free
 
-Version 1.3.0 and later of the App do not offer FlexLex Pro ("Pro") to new buyers. These versions contain no ads, and the features that Pro unlocked in earlier versions are available to everyone who uses them. We may offer a paid version with other features in the future; its price and contents will be shown before you buy.
+Version 1.3.0 and later of the App are free. They contain no ads and no purchases. We may offer a paid version with other features in the future. If we do, its price and contents will be shown before you buy, and you will never be charged without agreeing to it first.
 
-In versions 1.2.x and earlier, Pro is a paid subscription that removes ads and unlocks the features shown in the App at the time of purchase ("Pro features"). Sections 3.2 to 3.10 apply to everyone who bought Pro, whichever version they use now.
+Earlier versions offered a paid version called FlexLex Pro and packs of gems through Google Play. They are no longer sold. If you bought something in an earlier version, the rules of Google Play and your rights under the law continue to apply to that purchase; contact us if you have a question about it.
 
-### 3.2 Billing
+### 3.2 Gems
 
-In versions that offer it, FlexLex Pro is an auto-renewing annual subscription billed at $15.00 USD per year (or the equivalent price in your local currency as displayed at the time of purchase). An existing subscription keeps renewing until you cancel it (Section 3.4); updating the App does not cancel it. Billing is handled exclusively by Google Play (Android) or Apple App Store (iOS). By subscribing, you agree to the billing terms of the applicable platform. We do not process payments directly and do not have access to your payment information.
-
-### 3.3 Free Trial
-
-The 30-day free trial offered in the earliest versions of the App has been retired and is no longer available.
-
-### 3.4 Cancellation and Refunds
-
-You may cancel your subscription at any time through your Google Play or Apple App Store account settings. Cancellation takes effect at the end of the current billing period; you retain access to Pro features until that date. Refunds are governed by the refund policies of Google Play or Apple App Store respectively. We do not issue refunds directly. After cancellation, you will retain access to the free features of the App.
-
-### 3.5 Grace Period
-
-If a renewal payment fails, Pro features remain accessible for a grace period of up to 7 days while the platform retries the payment. If payment is not collected within the grace period, Pro access is suspended until the subscription is renewed.
-
-### 3.6 Price Changes
-
-We reserve the right to change the subscription price at any time. Price changes will take effect at the start of the next subscription period following notice to you. Your continued subscription after a price change constitutes your acceptance of the new price.
-
-### 3.7 Right to Modify or Discontinue Pro Features
-
-We reserve the right to add, modify, remove, or discontinue any Pro feature at any time, with or without notice, and without liability to you. We do not guarantee that any specific feature will remain available throughout your subscription period. If we discontinue the Pro subscription entirely, we will make reasonable efforts to notify users, but we are not obligated to provide a refund for any remaining subscription period beyond what the applicable platform's refund policy requires.
-
-### 3.8 No Liability for Billing Platform Failures
-
-Purchase processing, subscription management, and billing are handled exclusively by Google Play or Apple App Store. We are not responsible for any failure, error, delay, or interruption of the billing platform, including but not limited to failed purchases, incorrect charges, missed renewals, or platform outages. All billing disputes must be directed to the applicable platform.
-
-### 3.9 Purchase Verification Availability
-
-Purchases are confirmed by Google Play or Apple App Store. In rare cases Pro is activated through our own verification service instead. While we make reasonable efforts to keep that service available, we do not guarantee uninterrupted availability. Temporary unavailability of a store or of our service does not end your Pro entitlement, which will be restored once the service is available again.
-
-### 3.10 Termination of Pro Access
-
-We reserve the right to terminate or suspend your Pro subscription without refund if you violate these Terms, abuse the App, attempt to circumvent purchase verification, share or resell access credentials, or engage in any fraudulent activity in connection with the App or its purchase system.
-
-### 3.11 Virtual Currency (Gems)
-
-The App may include a virtual currency ("Gems") that can be earned through use of the App and spent on items within it. Version 1.3.0 and later do not sell Gems. Earlier versions offered them through Google Play as a consumable in-app product; a pack you already paid for is still delivered. Gems and any other virtual items:
-
-- Have no monetary value, are not redeemable for cash, and cannot be exchanged, transferred, sold, or traded outside the App;
-- Are licensed to you for personal, non-commercial use within the App only; you acquire no ownership or property interest in them;
-- Are consumed when used within the App. Purchases of consumable virtual currency are final and non-refundable once the Gems have been delivered to your account, except where a refund is required by the applicable platform's policy or by mandatory law;
-- May be modified, revalued, expired, or discontinued by us at any time, with or without notice, and without liability to you.
-
-We do not process Gem purchases directly; all such purchases are or were handled by Google Play, subject to its terms, and we do not have access to your payment information. Any Gems you have earned or purchased are forfeited if your access to the App is terminated under these Terms or if you uninstall the App.
+The App includes a virtual currency ("Gems") that you earn by studying and can spend on items within the App. Gems cannot be bought. They have no monetary value and cannot be exchanged for cash, transferred or sold. They are stored only on your device and are lost if you uninstall the App without a backup. We may change how Gems are earned and what they can be spent on.
 
 ## 4. License
 
@@ -135,13 +92,13 @@ You are solely responsible for ensuring that any images you add to the App (whet
 The App may interact with or enable access to third-party services, websites, and content. These include but are not limited to:
 
 - **Google ML Kit** — for on-device OCR, language detection and translation
-- **Google Play Billing** — for purchases
+- **Google Play Billing** — part of Google Play, contacted when the App starts
 - **GitHub** (raw.githubusercontent.com) — for downloading spell-check dictionaries
 - **Ente** (models.ente.io) — for downloading the handwriting recognition model on Android
 - **Your device's text-to-speech service** — for word pronunciation
 - **Your device's native share functionality** — for importing and exporting files
 - **Cloudflare** (Workers and D1) — which hosts Device Sync and our verification service
-- **In versions 1.2.x and earlier only: Google AdMob** — for advertising, and the **Google Gemini API** — for the optional AI story feature, used with your own API key (see the Privacy Policy for details)
+- **In versions 1.2.x and earlier only: Google AdMob** — an advertising service, now switched off, and the **Google Gemini API** — for the optional AI story feature, used with your own API key (see the Privacy Policy for details)
 
 ### 6.1 Third-Party Terms
 
@@ -200,15 +157,12 @@ YOU EXPRESSLY ACKNOWLEDGE AND AGREE THAT YOUR USE OF THE APP IS AT YOUR SOLE RIS
 - Creating and maintaining backups of your data
 - Compliance with applicable laws when using the App
 - Any interactions with third-party services accessed through the App
-- Any inability to access Pro features, if you bought them, due to a store or verification service being unavailable
-- Any changes to, removal of, or interruption of Pro features
-- Any failure of a third-party billing platform to process or renew your subscription
 - Any bugs, errors, crashes, or unexpected behaviour in the App
 - Any loss of study progress, streaks, or statistics resulting from App use, device failure, or data corruption
 
 YOU VOLUNTARILY ASSUME ALL SUCH RISKS, KNOWN AND UNKNOWN, EVEN IF ARISING FROM THE NEGLIGENCE OR FAULT OF THE DEVELOPER.
 
-YOUR SOLE AND EXCLUSIVE REMEDY FOR DISSATISFACTION WITH THE APP OR ANY OF ITS FEATURES IS TO CANCEL YOUR SUBSCRIPTION (IF YOU HAVE ONE) AND STOP USING AND UNINSTALL THE APP. NO OTHER REMEDY, INCLUDING ANY CLAIM FOR DAMAGES, SHALL BE AVAILABLE TO YOU.
+YOUR SOLE AND EXCLUSIVE REMEDY FOR DISSATISFACTION WITH THE APP OR ANY OF ITS FEATURES IS TO STOP USING AND UNINSTALL THE APP. NO OTHER REMEDY, INCLUDING ANY CLAIM FOR DAMAGES, SHALL BE AVAILABLE TO YOU.
 
 ## 10. Limitation of Liability
 
@@ -232,9 +186,9 @@ IN NO EVENT SHALL THE DEVELOPER, ITS AFFILIATES, OFFICERS, DIRECTORS, EMPLOYEES,
 
 WHETHER BASED ON WARRANTY, CONTRACT, TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY, OR ANY OTHER LEGAL THEORY, AND WHETHER OR NOT WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
 
-### 10.2 Maximum Liability
+### 10.2 What We Do Not Exclude
 
-IF, NOTWITHSTANDING THE ABOVE, WE ARE FOUND LIABLE FOR ANY REASON, OUR TOTAL AGGREGATE LIABILITY TO YOU FOR ALL CLAIMS ARISING FROM OR RELATED TO THE APP SHALL NOT EXCEED THE AMOUNT YOU ACTUALLY PAID FOR THE APP IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM, OR ONE US DOLLAR ($1.00 USD), WHICHEVER IS GREATER.
+Nothing in these Terms excludes or limits liability that cannot be excluded or limited by law. This includes liability for harm caused intentionally or by gross negligence, and for injury to a person's life, health or other personal rights.
 
 ### 10.3 Essential Basis
 
@@ -341,7 +295,7 @@ If you are not a resident of the European Union, the European Economic Area, or 
 
 ### 16.3 EU/EEA/UK Users
 
-If you are a resident of the European Union, the European Economic Area, or the United Kingdom, you may bring proceedings in the courts of your country of residence in accordance with applicable mandatory consumer protection laws, or in the courts of Prague, Czech Republic. You may also use the European Commission's Online Dispute Resolution (ODR) platform at https://ec.europa.eu/consumers/odr if applicable.
+If you are a resident of the European Union, the European Economic Area, or the United Kingdom, you may bring proceedings in the courts of your country of residence in accordance with applicable mandatory consumer protection laws, or in the courts of Prague, Czech Republic.
 
 ### 16.4 Class Action Waiver
 
@@ -412,6 +366,8 @@ Each party's obligations under these Terms are independent of the other party's 
 ## 24. Contact
 
 If you have any questions about these Terms, please contact us at:
+
+**[full legal name]**, trading as **Wamaly**, [registered business address], Czech Republic, company ID (IČO) [number]
 
 **Email:** privacy@flexlex.app
 
