@@ -1,7 +1,7 @@
 # Terms of Service
 
 **FlexLex**
-**Last Updated: [release date of 1.3.0]**
+**Last Updated: December 22, 2026**
 
 Please read these Terms of Service ("Terms", "Agreement") carefully before using the FlexLex mobile application ("the App", "Service") operated by **František Kopl**, trading as **Wamaly**, Bílkova 855/19, Staré Město, 110 00 Praha 1, Czech Republic, company ID (IČO) 14278588 ("we", "us", "our", "the Developer"). By downloading, installing, or using the App, you ("User", "you", "your") agree to be bound by these Terms in their entirety. If you do not agree to these Terms, you must immediately stop using and uninstall the App.
 
