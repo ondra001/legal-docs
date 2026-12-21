@@ -5,7 +5,7 @@
 
 This Privacy Policy describes how FlexLex ("the App", "we", "us", or "our") handles information when you use our mobile application. By using the App, you agree to the practices described in this Privacy Policy. If you do not agree, please do not use the App.
 
-**Who is responsible for your data.** The controller is **[full legal name]**, trading as **Wamaly**, [registered business address], Czech Republic, company ID (IČO) [number]. You can reach us at privacy@flexlex.app.
+**Who is responsible for your data.** The controller is **František Kopl**, trading as **Wamaly**, Bílkova 855/19, 110 00 Praha, Czech Republic, company ID (IČO) 14278588. You can reach us at privacy@flexlex.app.
 
 ## 1. Overview
 
@@ -281,7 +281,7 @@ THE APP IS PROVIDED ON AN "AS IS" AND "AS AVAILABLE" BASIS. WE MAKE NO WARRANTIE
 
 If you have any questions, concerns, or requests regarding this Privacy Policy, please contact us at:
 
-**[full legal name]**, trading as **Wamaly**, [registered business address], Czech Republic, company ID (IČO) [number]
+**František Kopl**, trading as **Wamaly**, Bílkova 855/19, 110 00 Praha, Czech Republic, company ID (IČO) 14278588
 
 **Email:** privacy@flexlex.app
 
